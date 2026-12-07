@@ -14,15 +14,30 @@ import {
   Headphones,
   ArrowRight,
   MessageSquareHeart,
+  User,
 } from "lucide-react";
 
 export default function ContactPage() {
   const contactDetails = [
     {
+      icon: User,
+      label: "Contact Person",
+      value: "Sachin Lokhande",
+      href: undefined,
+      hint: "Design 1123 · Coreline IT Solutions",
+    },
+    {
       icon: Phone,
       label: "Mobile Number",
       value: "+91 86248 51123",
       href: "tel:+918624851123",
+      hint: "Tap to call · Mon–Sat, 10 AM – 7 PM IST",
+    },
+    {
+      icon: Phone,
+      label: "Mobile Number",
+      value: "+91 75179 99933",
+      href: "tel:+917517999933",
       hint: "Tap to call · Mon–Sat, 10 AM – 7 PM IST",
     },
     {
@@ -115,7 +130,7 @@ export default function ContactPage() {
 
                   return (
                     <Wrapper
-                      key={item.label}
+                      key={`${item.label}-${item.value}`}
                       {...(wrapperProps as any)}
                       className="glass-card p-5 flex gap-4 items-start border border-white/5 hover:border-brand-orange/30 transition-all duration-300 block"
                     >
