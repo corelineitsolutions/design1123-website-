@@ -1,3 +1,5 @@
+import { Phone, User } from "lucide-react";
+
 export function Footer() {
   const links = {
     Explore: [
@@ -33,9 +35,22 @@ export function Footer() {
               />
               <span>Design <span className="text-gradient">1123</span></span>
             </div>
-            <p className="text-text-secondary mb-8 max-w-sm leading-relaxed text-sm">
+            <p className="text-text-secondary max-w-sm leading-relaxed text-sm">
               The professional template creation platform that enables users to design beautiful and professional marketing graphics in minutes, with zero design experience required.
             </p>
+            <div className="space-y-2 text-sm text-text-secondary">
+              <div className="flex items-center gap-2.5 text-white font-medium">
+                <User className="w-4 h-4 text-brand-orange flex-shrink-0" />
+                <span>Sachin Lokhande</span>
+              </div>
+              <a
+                href="tel:+917517999933"
+                className="inline-flex items-center gap-2.5 hover:text-white transition-colors"
+              >
+                <Phone className="w-4 h-4 text-brand-orange flex-shrink-0" />
+                <span>+91 75179 99933</span>
+              </a>
+            </div>
             <div className="flex items-center gap-3">
                {/* Social Icons mock */}
                {["FB", "TW", "IG", "YT"].map((social, i) => (
