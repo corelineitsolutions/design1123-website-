@@ -22,7 +22,7 @@ export default function ContactPage() {
     {
       icon: User,
       label: "Contact Person",
-      value: "Sachin Lokhande",
+      value: "Design 1123 Support Team",
       href: undefined,
       hint: "Design 1123 · Coreline IT Solutions",
     },
@@ -31,13 +31,6 @@ export default function ContactPage() {
       label: "Mobile Number",
       value: "+91 86248 51123",
       href: "tel:+918624851123",
-      hint: "Tap to call · Mon–Sat, 10 AM – 7 PM IST",
-    },
-    {
-      icon: Phone,
-      label: "Mobile Number",
-      value: "+91 75179 99933",
-      href: "tel:+917517999933",
       hint: "Tap to call · Mon–Sat, 10 AM – 7 PM IST",
     },
     {

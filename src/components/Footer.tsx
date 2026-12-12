@@ -41,14 +41,14 @@ export function Footer() {
             <div className="space-y-2 text-sm text-text-secondary">
               <div className="flex items-center gap-2.5 text-white font-medium">
                 <User className="w-4 h-4 text-brand-orange flex-shrink-0" />
-                <span>Sachin Lokhande</span>
+                <span>Design 1123 Support Team</span>
               </div>
               <a
-                href="tel:+917517999933"
+                href="tel:+918624851123"
                 className="inline-flex items-center gap-2.5 hover:text-white transition-colors"
               >
                 <Phone className="w-4 h-4 text-brand-orange flex-shrink-0" />
-                <span>+91 75179 99933</span>
+                <span>+91 86248 51123</span>
               </a>
             </div>
             <div className="flex items-center gap-3">
